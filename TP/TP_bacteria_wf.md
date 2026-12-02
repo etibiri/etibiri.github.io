@@ -39,7 +39,13 @@ conda config --add channels conda-forge
 conda config --add channels nanoporetech
 conda config --set channel_priority strict
 ```
+```bash
+conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/main
+```
 
+```bash
+conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/r
+```
 Créer environnement
 
 ```bash
